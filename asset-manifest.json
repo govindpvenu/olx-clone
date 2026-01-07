@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/olx-clone/static/css/main.b17ec2be.css",
+    "main.js": "/olx-clone/static/js/main.28e09077.js",
+    "static/media/olx-logo.png": "/olx-clone/static/media/olx-logo.b3f099a2fe7978c70944.png",
+    "index.html": "/olx-clone/index.html",
+    "main.b17ec2be.css.map": "/olx-clone/static/css/main.b17ec2be.css.map",
+    "main.28e09077.js.map": "/olx-clone/static/js/main.28e09077.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b17ec2be.css",
+    "static/js/main.28e09077.js"
+  ]
+}
